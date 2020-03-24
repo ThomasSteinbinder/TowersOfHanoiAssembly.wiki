@@ -23,12 +23,14 @@ As the very first image from above shows, the LED with the number **1** should b
 
 The following table shows how the components need to be connected in order to work with my software:
 
-Button tower 1	PD2	2
-Button tower 2	PD3	3
-Button tower 3	PD4	4
-Status LED tower 1	PD5	5
-Status LED tower 2	PD6	6
-Status LED tower 3	PD7	7
-Shift register - data	PB1	9
-Shift register - latch	PB2	10
-Shift register - clock	PB3	11
+Component | Pin | Arduino label
+--- | --- | ---
+Button tower 1 | PD2 | 2
+Button tower 2 | PD3 | 3
+Button tower 3 | PD4 | 4
+Status LED tower 1 | PD5 | 5
+Status LED tower 2 | PD6 | 6
+Status LED tower 3 | PD7 | 7
+Shift register - data | PB1 | 9
+Shift register - latch | PB2 | 10
+Shift register - clock | PB3 | 11
