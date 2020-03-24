@@ -23,7 +23,7 @@ As the very first image from above shows, the LED with the number **1** should b
 
 The following table shows how the components need to be connected in order to work with my software:
 
-Component | Pin | Arduino label
+Component | Pin | Arduino pin label
 --- | --- | ---
 Button tower 1 | PD2 | 2
 Button tower 2 | PD3 | 3
