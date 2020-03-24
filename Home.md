@@ -13,6 +13,8 @@ This is how it looked on my breadboard. I actually didn’t check if the connect
 
 [[images/breadboard.jpg]]
 
+[[images/soldered_leds.jpg]]
+
 This scheme shows you the correct wiring (but only for 3 shift registers)
 
 [[images/74hc595_daisychain.jpg]]
