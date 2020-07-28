@@ -9,12 +9,6 @@ In order to get so many LEDs connected to the Arduino UNO, I used 8 Bit shift re
 
 [[images/74hc595.jpg]]
 
-This is how it looked on my breadboard. I actually didn’t check if the connections in this picture are still correct, since this setup wandered around several boxes during the last few months… It’s just to give you an idea 😉
-
-[[images/breadboard.jpg]]
-
-[[images/soldered_leds.jpg]]
-
 This scheme shows you the correct wiring (but only for 3 shift registers)
 
 [[images/74hc595_daisychain.jpg]]
