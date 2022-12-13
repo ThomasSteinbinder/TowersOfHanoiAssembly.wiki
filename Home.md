@@ -5,7 +5,7 @@ This game is designed to be played with three buttons. One for each of the three
  
 [[images/architecture.png]]
 
-In order to get so many LEDs connected to the Arduino UNO, I used 8 Bit shift registers. To be exact, I used 4x the **47HC595** in daisy chain.
+In order to get so many LEDs connected to the Arduino UNO, I used 8 Bit shift registers. To be exact, I used 4x the **74HC595** in daisy chain.
 
 [[images/74hc595.jpg]]
 
